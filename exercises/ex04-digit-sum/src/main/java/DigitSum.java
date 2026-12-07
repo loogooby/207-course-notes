@@ -21,7 +21,10 @@ public class DigitSum {
      * @return the sum of its decimal digits
      */
     public static int digitSum(int n) {
-        // TODO: complete
-        return 0;
+        int output = 0;
+        for(String s :Integer.toString(Math.abs(n)).split("")){
+            output += Integer.valueOf(s);
+        }
+        return output;
     }
 }
