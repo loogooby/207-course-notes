@@ -45,7 +45,8 @@ class ExtractorTest {
 
   @Test
   void masksASingleEmail() {
-    assertEquals("Contact *** for help.", Extractor.maskEmails("Contact user@example.com for help."));
+    assertEquals(
+        "Contact *** for help.", Extractor.maskEmails("Contact user@example.com for help."));
   }
 
   @Test

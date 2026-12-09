@@ -30,9 +30,9 @@ class ManagerTest {
   }
 
   /**
-   * The real payoff of the DIP: once Manager depends on the IWorker abstraction,
-   * it works with implementations that did not exist when Manager was written —
-   * such as this one, defined here in the test.
+   * The real payoff of the DIP: once Manager depends on the IWorker abstraction, it works with
+   * implementations that did not exist when Manager was written — such as this one, defined here in
+   * the test.
    */
   @Test
   void managesAnImplementationItHasNeverSeenBefore() {

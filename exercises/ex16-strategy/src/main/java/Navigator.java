@@ -1,15 +1,14 @@
 /**
  * Exercise (Chapter 12: Design Patterns) — the Strategy pattern.
  *
- * {@code Navigator} is the <em>Context</em> from the chapter's example. It
- * holds a {@link DirectionGenerator} strategy and delegates to it, so the same
- * Navigator can produce driving or transit directions just by swapping the
- * strategy — without changing this class.
+ * <p>{@code Navigator} is the <em>Context</em> from the chapter's example. It holds a {@link
+ * DirectionGenerator} strategy and delegates to it, so the same Navigator can produce driving or
+ * transit directions just by swapping the strategy — without changing this class.
  *
- * Complete the constructor, the setter, and {@code getDirections} so they store
- * and use the strategy. Edit only this file (and {@link TransitDirections}).
+ * <p>Complete the constructor, the setter, and {@code getDirections} so they store and use the
+ * strategy. Edit only this file (and {@link TransitDirections}).
  *
- * Relevant reading: 12.3.1. Strategy.
+ * <p>Relevant reading: 12.3.1. Strategy.
  */
 public class Navigator {
 
@@ -34,8 +33,7 @@ public class Navigator {
   }
 
   /**
-   * Returns directions to {@code destination} by delegating to the current
-   * strategy.
+   * Returns directions to {@code destination} by delegating to the current strategy.
    *
    * @param destination where to go
    * @return the directions produced by the current strategy

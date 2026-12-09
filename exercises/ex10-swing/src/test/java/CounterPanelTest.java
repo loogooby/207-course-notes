@@ -5,8 +5,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  * Tests for {@link CounterPanel}. Do NOT modify this file.
  *
- * These build the panel and click the button programmatically with
- * {@code doClick()} — no window is shown, so they run without a display.
+ * <p>These build the panel and click the button programmatically with {@code doClick()} — no window
+ * is shown, so they run without a display.
  */
 class CounterPanelTest {
 
